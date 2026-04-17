@@ -1,0 +1,8 @@
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0          # faster HTML parser for BeautifulSoup
+openai>=1.14.0
+pandas>=2.0.0
+numpy>=1.26.0
+tiktoken>=0.6.0      # optional: precise token counting for OpenAI models
+pytest>=8.0.0
